@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+    --ink: #16283a;
+    --teal: #116d75;
+    --copy: #425466;
+    --line: #dce5e7;
+    --paper: #fff
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 14px/1.55 'DM Sans', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased
+}
+
+.wrap {
+    width: min(calc(100% - 64px), 1080px);
+    margin-inline: auto
+}
+
+header {
+    border-bottom: 1px solid var(--line)
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 64px
+}
+
+.brand {
+    font: 800 24px Manrope, Arial, sans-serif;
+    letter-spacing: -.06em;
+    color: var(--ink)
+}
+
+a {
+    color: var(--teal);
+    text-decoration: none
+}
+
+a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px
+}
+
+a:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 4px
+}
+
+.brand span,
+h1 span {
+    color: var(--teal)
+}
+
+.top>a:last-child {
+    font-size: 13px;
+    font-weight: 600
+}
+
+.intro {
+    padding: 30px 0 24px
+}
+
+.eyebrow,
+h3 {
+    font-size: 11px;
+    letter-spacing: .085em;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 700;
+    margin: 0 0 8px
+}
+
+h1,
+h2 {
+    font-family: Manrope, Arial, sans-serif;
+    line-height: 1.25;
+    letter-spacing: -.025em
+}
+
+h1 {
+    font-size: clamp(25px, 3vw, 32px);
+    margin: 0;
+    overflow-wrap: break-word
+}
+
+h2 {
+    font-size: 17px;
+    font-weight: 750;
+    margin: 0 0 17px
+}
+
+p {
+    margin: 0;
+    color: var(--copy)
+}
+
+.dossier {
+    display: grid;
+    grid-template-columns: minmax(0, 65fr) minmax(0, 35fr);
+    border-top: 1px solid var(--line);
+    padding: 24px 0 28px;
+    gap: 36px
+}
+
+.academic {
+    min-width: 0
+}
+
+.dossier-side {
+    min-width: 0;
+    border-left: 1px solid var(--line);
+    padding-left: 28px
+}
+
+.dossier-side section+section {
+    border-top: 1px solid var(--line);
+    margin-top: 24px;
+    padding-top: 24px
+}
+
+.academic h3:not(:first-of-type) {
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    margin-top: 18px
+}
+
+dl {
+    margin: 0;
+    display: grid;
+    gap: 11px
+}
+
+dt {
+    font-weight: 650;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+dd {
+    margin: 2px 0 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--copy)
+}
+
+.topics {
+    margin: 0 0 14px
+}
+
+.resources {
+    list-style: none;
+    padding: 0;
+    margin: 0
+}
+
+.resources li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+    overflow-wrap: anywhere
+}
+
+.resources li:last-child {
+    border-bottom: 0
+}
+
+.resources a {
+    font-weight: 600
+}
+
+.resources small {
+    color: var(--copy);
+    font-size: 11px
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 18px 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 13px
+}
+
+.pages {
+    display: flex;
+    gap: 4px
+}
+
+.pages a {
+    padding: 7px 10px;
+    color: var(--copy);
+    border-bottom: 2px solid transparent
+}
+
+.pages a[aria-current] {
+    border-color: var(--teal);
+    color: var(--teal);
+    font-weight: 700
+}
+
+.adjacent {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end
+}
+
+.skip {
+    position: absolute;
+    left: 12px;
+    top: -100px;
+    background: white;
+    padding: 8px
+}
+
+.skip:focus {
+    top: 8px
+}
+
+@media(max-width:760px) {
+    .wrap {
+        width: calc(100% - 36px)
+    }
+
+    .dossier {
+        grid-template-columns: 1fr;
+        gap: 24px
+    }
+
+    .dossier-side {
+        border-left: 0;
+        padding-left: 0;
+        border-top: 1px solid var(--line);
+        padding-top: 24px
+    }
+
+    .intro {
+        padding: 24px 0 20px
+    }
+
+    footer {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .adjacent {
+        justify-content: flex-start
+    }
+}
+
+@media print {
+
+    header,
+    footer,
+    .skip {
+        display: none
+    }
+
+    .wrap {
+        width: 100%
+    }
+
+    .dossier {
+        display: block
+    }
+
+    .dossier-side {
+        border-left: 0;
+        padding: 16px 0 0
+    }
+
+    dl>div {
+        break-inside: avoid
+    }
+}

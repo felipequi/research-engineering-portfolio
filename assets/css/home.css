@@ -1,0 +1,492 @@
+/* Home V2.3 — scoped refinements. Keep style.css unchanged. */
+body.home-editorial main :is(#about .bodycopy p, .education-description, #projects .project-info>p, .section-head>p, .hero-description, .hero-focus) {
+    text-align: left;
+    hyphens: none;
+    text-justify: auto;
+}
+
+body.home-editorial main .hero {
+    padding-top: 48px;
+    padding-bottom: 32px;
+}
+
+body.home-editorial .hero-specialization {
+    margin-bottom: 16px;
+}
+
+body.home-editorial .hero-description {
+    margin-bottom: 10px;
+}
+
+body.home-editorial #projects .project-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+body.home-editorial #projects .tags {
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+body.home-editorial #projects .project-footer {
+    margin-top: 16px;
+}
+
+body.home-editorial #projects .project-status {
+    min-height: 2.8em;
+}
+
+body.home-editorial .contact {
+    padding: 64px 0;
+}
+
+body.home-editorial .contact .section-label {
+    color: #8ed2cf;
+}
+
+body.home-editorial .contact-note {
+    color: #bed0da;
+}
+
+body.home-editorial .architecture {
+    display: grid;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+body.home-editorial .architecture-cap,
+body.home-editorial .architecture-base {
+    text-align: center;
+    padding: 18px 20px;
+    border-radius: 6px;
+}
+
+body.home-editorial .architecture-cap {
+    background: #0b1a2b;
+    color: #fff;
+}
+
+body.home-editorial .architecture-cap h3 {
+    color: #fff;
+}
+
+body.home-editorial .architecture-cap p {
+    color: #bed0da;
+}
+
+body.home-editorial .architecture-base {
+    background: #e5eeee;
+    color: #16283a;
+}
+
+body.home-editorial .architecture h3 {
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0 0 6px;
+}
+
+body.home-editorial .architecture p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Compact, direct navigation — no interactive panel. */
+body.home-editorial .pillar-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+}
+
+body.home-editorial .pillar-list li {
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+}
+
+body.home-editorial .pillar-card {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) 24px;
+    align-items: center;
+    gap: 16px;
+    min-height: 68px;
+    padding: 10px 18px;
+    background: #fff;
+    border: 1px solid #dce6e9;
+    border-radius: 6px;
+    color: #16283a;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: background .15s, border-color .15s;
+}
+
+body.home-editorial .pillar-card:hover {
+    background: #edf5f4;
+    border-color: #167e83;
+}
+
+body.home-editorial .pillar-card:focus-visible {
+    outline: 2px solid #116d75;
+    outline-offset: 3px;
+}
+
+body.home-editorial .pillar-number {
+    font-size: 20px;
+    font-weight: 700;
+    color: #116d75;
+    font-variant-numeric: tabular-nums;
+}
+
+body.home-editorial .pillar-copy {
+    display: grid;
+    gap: 3px;
+    min-width: 0;
+    text-align: left;
+    hyphens: none;
+    overflow-wrap: break-word;
+}
+
+body.home-editorial .pillar-copy strong {
+    font-size: 17px;
+    line-height: 1.35;
+    font-weight: 650;
+}
+
+body.home-editorial .pillar-copy>span {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #526677;
+}
+
+body.home-editorial .pillar-arrow {
+    font-size: 20px;
+    color: #116d75;
+    text-align: right;
+}
+
+body.home-editorial .architecture .architecture-note {
+    color: #526677;
+    font-size: 13px;
+}
+
+body.home-editorial .architecture-cap,
+body.home-editorial .architecture-base {
+    padding: 14px 18px;
+}
+
+body.home-editorial main p {
+    text-align: left;
+    hyphens: none;
+}
+
+body.home-editorial .architecture-cap p,
+body.home-editorial .architecture-base p {
+    text-align: center;
+}
+
+body.home-editorial .pillar-landing {
+    padding-top: 48px;
+    padding-bottom: 64px;
+    max-width: 900px;
+}
+
+body.home-editorial .pillar-landing h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.15;
+    overflow-wrap: break-word;
+}
+
+body.home-editorial .pillar-landing section {
+    margin: 28px 0;
+    padding-top: 20px;
+    border-top: 1px solid #dce6e9;
+}
+
+body.home-editorial .pillar-landing h2 {
+    font-size: 24px;
+}
+
+body.home-editorial .pillar-landing a {
+    color: #116d75;
+    text-decoration: underline;
+}
+
+body.home-editorial .pillar-note {
+    font-size: 14px;
+    color: #526677;
+}
+
+@media(max-width:849px) {
+    body.home-editorial main .hero {
+        padding-top: 32px;
+    }
+
+    body.home-editorial .contact {
+        padding: 40px 0;
+    }
+}
+
+@media(max-width:600px) {
+    body.home-editorial .pillar-card {
+        grid-template-columns: 25px minmax(0, 1fr) 16px;
+        gap: 10px;
+        padding: 12px;
+        min-height: 72px;
+    }
+
+    body.home-editorial .pillar-copy strong {
+        font-size: 15px;
+    }
+
+    body.home-editorial .pillar-copy>span {
+        font-size: 13px;
+    }
+
+    body.home-editorial .pillar-number {
+        font-size: 17px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    body.home-editorial .pillar-card {
+        transition: none;
+    }
+}
+
+/* Final editorial refinement — scoped to the home page. */
+body.home-editorial main:has(#skills) .academic-background {
+    margin-top: 24px;
+}
+
+body.home-editorial main:has(#skills) .academic-heading {
+    margin-bottom: 16px;
+}
+
+body.home-editorial main:has(#skills) .section-head {
+    margin-bottom: 20px;
+}
+
+body.home-editorial main:has(#skills) .architecture {
+    gap: 10px;
+    margin-top: 16px;
+}
+
+body.home-editorial main:has(#skills) .architecture-base p {
+    color: #3d4c5c;
+}
+
+body.home-editorial main:has(#skills) .pillar-copy>span {
+    color: #4a5568;
+}
+
+body.home-editorial main:has(#skills) :is(.education-country, .project-meta, .project-footer .project-status) {
+    color: #4a5568;
+}
+
+body.home-editorial main:has(#skills) #projects .project-footer .project-status {
+    color: #4a5568;
+    font-size: 12px;
+}
+
+body.home-editorial main:has(#skills) .project-visual .visual-caption {
+    background: rgba(11, 26, 43, .9);
+    color: #fff;
+}
+
+body.home-editorial main:has(#skills) .project-info {
+    flex: 1;
+}
+
+body.home-editorial main:has(#skills) .project-footer {
+    margin-top: 12px;
+}
+
+body.home-editorial main:has(#skills) .contact {
+    padding: 44px 0;
+}
+
+body.home-editorial main:has(#skills) .contact .primary {
+    background: #167e83;
+    color: #fff;
+    border-color: #167e83;
+}
+
+body.home-editorial main:has(#skills) .contact-note a {
+    color: #dce6e9;
+}
+
+body.home-editorial main:has(#skills) .contact-note {
+    margin-top: 16px;
+}
+
+body.home-editorial .nav a:focus-visible,
+body.home-editorial main a:focus-visible {
+    outline: 2px solid #116d75;
+    outline-offset: 3px;
+}
+
+body.home-editorial .contact a:focus-visible {
+    outline-color: #fff;
+}
+
+@media(max-width:620px) {
+    body.home-editorial main:has(#skills) .contact {
+        padding: 32px 0;
+    }
+
+    body.home-editorial .nav nav a {
+        white-space: nowrap;
+    }
+
+    body.home-editorial .nav nav {
+        gap: 8px 12px;
+    }
+}
+
+
+/* V2.4 — selective editorial alignment and minimal contact. */
+body.home-editorial main:has(#skills) :is(.hero-description, .hero-focus, #about .bodycopy p, .education-description, #projects .project-info>p) {
+    text-align: left;
+    hyphens: none;
+}
+
+@media (min-width: 1000px) {
+    body.home-editorial main:has(#skills) :is(.hero-description, .hero-focus, #about .bodycopy p, .education-description) {
+        text-align: justify;
+        text-align-last: left;
+        hyphens: none;
+    }
+}
+
+body.home-editorial main:has(#skills) .contact-minimal {
+    background: #0b1a2b;
+    padding: 36px 0;
+}
+
+body.home-editorial .contact-minimal h2 {
+    font-size: clamp(30px, 3.5vw, 42px);
+    line-height: 1.15;
+    margin: 10px 0 12px;
+}
+
+body.home-editorial .contact-minimal p {
+    color: #cbd8e2;
+    font-size: 16px;
+    margin: 0;
+    text-align: left;
+}
+
+body.home-editorial .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+body.home-editorial .contact-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 9px 16px;
+    box-sizing: border-box;
+    border: 1px solid #496173;
+    border-radius: 6px;
+    color: #fff;
+    background: transparent;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background .15s, border-color .15s;
+}
+
+body.home-editorial .contact-link svg {
+    width: 18px;
+    height: 18px;
+    flex: none;
+    color: #80c8c5;
+}
+
+body.home-editorial .contact-link:hover {
+    background: #162e42;
+    border-color: #80c8c5;
+    color: #fff;
+}
+
+body.home-editorial main .contact-minimal .contact-link:focus-visible {
+    outline: 2px solid #80c8c5;
+    outline-offset: 3px;
+}
+
+body.home-editorial footer .footerinner {
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+@media(max-width:620px) {
+    body.home-editorial main:has(#skills) .contact-minimal {
+        padding: 28px 0;
+    }
+
+    body.home-editorial .contact-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    body.home-editorial .contact-link {
+        padding: 9px 8px;
+        font-size: 13px;
+    }
+}
+
+@media(max-width:340px) {
+    body.home-editorial .contact-links {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    body.home-editorial .contact-link {
+        transition: none;
+    }
+}
+
+/* V2.6 — Minimal editorial signature. */
+body.home-editorial #skills .architecture-signature {
+    border-top: 1px solid #ccdadc;
+    padding: 18px 12px 4px;
+    margin-top: 4px;
+    text-align: center;
+    background: transparent;
+}
+
+body.home-editorial #skills .architecture-signature h3 {
+    margin: 0 0 6px;
+    color: #16283a;
+    font-size: clamp(17px, 2vw, 21px);
+    line-height: 1.35;
+}
+
+body.home-editorial #skills .architecture-signature p {
+    margin: 0;
+    text-align: center;
+    line-height: 1.55;
+    hyphens: none;
+}
+
+body.home-editorial #skills .architecture-signature .signature-tagline {
+    color: #167e83;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+body.home-editorial #skills .architecture-signature .signature-foundations {
+    color: #4a5568;
+    font-size: 13px;
+    margin-top: 6px;
+}
